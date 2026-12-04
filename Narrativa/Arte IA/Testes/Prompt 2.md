@@ -1,7 +1,14 @@
+
+---
+
+![[Referência de estilo 02 — ladina elfa.png]]
+
+---
+
 # Prompt de estilo da webnovel (ChatGPT)
 
-Referência aprovada: `Referência de estilo 01 - protagonista genérico.png` (Tlum, 2026-12-03).
-Referência v2: `Referência de estilo 02 - ladina elfa (v2).png` (Tlum: "quase perfeito"). STYLE mantido exatamente como gerou essa imagem.
+Referência aprovada: `Referência de estilo 01 — protagonista genérico.png` (Tlum, 2026-12-03).
+Referência v2: `Referência de estilo 02 — ladina elfa (v2).png` (Tlum: "quase perfeito"). STYLE mantido exatamente como gerou essa imagem.
 Pendente: teste só de olhos no futuro. O olho ainda parece "anime moderno em rabisco perfeito"; o resto do estilo está aprovado.
 v2 (2026-12-03): STYLE refeito após a comparação ToG 1 x ToG 2 do Tlum: zero sombra, linha falha e irregular, cabelo como silhueta de cor única, pouco detalhe.
 Usar sempre numa conversa nova. O bloco STYLE é fixo para todos os personagens; o bloco CHARACTER muda.

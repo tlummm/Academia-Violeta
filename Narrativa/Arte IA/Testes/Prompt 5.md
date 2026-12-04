@@ -1,3 +1,10 @@
+
+---
+
+![[Referência de rosto 05 — teste v5.png]]
+
+---
+
 # Prompt de estilo da webnovel (ChatGPT)
 
 Guia de arte da webnovel: estilo inspirado no anime de Tower of God, 1ª temporada (2020), descrito em traços, sem citar a obra nem subir imagens dela no GPT.
@@ -12,11 +19,11 @@ Atualizado em 2026-12-04 (v6).
 ## Referências salvas
 | Arquivo                                                           | O que é                                                                                                     |
 | ----------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
-| `Referência de estilo 01 - protagonista genérico.png`             | Primeiro acerto de composição (estilo antigo, polido; não reproduzível exatamente)                          |
-| `Referência de estilo 02 - ladina elfa (v2).png`                  | Primeiro acerto do traço ToG 1: linha falha, zero sombra, cabelo silhueta                                   |
-| `Referência de estilo 03 - sacerdotisa (teste de reprodução).png` | Prova de que o estilo sai do prompt, do zero                                                                |
-| `Referência de rosto 04 - teste v4.png`                           | Teste de rosto v4: tudo certo menos os olhos (2026-12-04)                                                   |
-| `Referência de rosto 05 - teste v5.png`                           | **Melhor resultado até agora** (prompt v5): "o mais perto que chegamos", olho quase todo certo (2026-12-04) |
+| `Referência de estilo 01 — protagonista genérico.png`             | Primeiro acerto de composição (estilo antigo, polido; não reproduzível exatamente)                          |
+| `Referência de estilo 02 — ladina elfa (v2).png`                  | Primeiro acerto do traço ToG 1: linha falha, zero sombra, cabelo silhueta                                   |
+| `Referência de estilo 03 — sacerdotisa (teste de reprodução).png` | Prova de que o estilo sai do prompt, do zero                                                                |
+| `Referência de rosto 04 — teste v4.png`                           | Teste de rosto v4: tudo certo menos os olhos (2026-12-04)                                                   |
+| `Referência de rosto 05 — teste v5.png`                           | **Melhor resultado até agora** (prompt v5): "o mais perto que chegamos", olho quase todo certo (2026-12-04) |
 
 ## O que já aprendemos (regras do traço)
 1. **Zero sombra** no personagem; cor chapada. Exceções: a sombra opaca da pálpebra no olho e a sombra do queixo.

@@ -1,6 +1,13 @@
+
+---
+
+![[Referência de estilo 01 — protagonista genérico.png]]
+
+---
+
 # Prompt de estilo da webnovel (ChatGPT)
 
-Referência aprovada: `Referência de estilo 01 - protagonista genérico.png` (Tlum, 2026-12-03).
+Referência aprovada: `Referência de estilo 01 — protagonista genérico.png` (Tlum, 2026-12-03).
 Usar sempre numa conversa nova. O bloco STYLE é fixo para todos os personagens; o bloco CHARACTER muda.
 
 ```
