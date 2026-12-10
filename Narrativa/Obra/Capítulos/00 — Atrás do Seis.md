@@ -8,7 +8,7 @@ Estar na mira de um revólver faz a cabeça trabalhar rápido. Não nas coisas g
 Pus a comida do cachorro? Paguei a conta de luz? Devolvi a furadeira do vizinho?
 Uma vida inteira, e o que aparece na minha mente é uma furadeira.
 Dizem que nessa hora o filme da vida passa. O meu não. Fica pausado na maldita furadeira.
-Mas além das futilidades, quando se está diante do fim todo mundo congela. Uns correm, alguns gritam, outros se encolhem no chão. Eu fiz pior. Andei em direção à morte.
+Mas além das futilidades, quando se está diante do fim quase todo mundo congela. Uns correm, alguns gritam, outros se encolhem no chão. Eu fiz pior. Andei em direção à morte.
 Quis bancar o herói.
 O dedo do atirador aperta. O cão do revólver sobe e o tambor gira num clique.
 Minhas mãos se levantam antes de eu mandar. Inútil e automático.
@@ -21,13 +21,13 @@ Abro devagar. Fecho devagar. Algo continua errado.
 Olho para ela e conto: polegar, indicador, dedo do meio.
 Cadê o resto?
 O mindinho está ali, preso por um fiapo de pele, pendurado. O vento balança ele, brincando nas costas da minha mão. Meu anelar, só Deus sabe onde foi parar.
-Tomar um tiro não é como nos filmes, com jatos vermelhos e membros espalhados para todo o lado. Pelo menos com a minha mão está sendo em partes: primeiro vem a carne, rosada, aberta na maior parte dela. Depois o branco dos ossos, ossinhos de dedo, pequenos. Só então o sangue chega e encharca a mão, depois o braço e por fim o chão.
+Tomar um tiro não é como nos filmes, com jatos vermelhos e membros espalhados para todo o lado. Na minha mão, pelo menos, está sendo em partes: primeiro vem a carne, rosada, aberta na maior parte dela. Depois o branco dos ossos, ossinhos de dedo, pequenos. Só então o sangue chega e encharca a mão, depois o braço e por fim o chão.
 Grãos pretos de pólvora estão cravados na pele, como pimenta-do-reino. Ardem feito faísca de churrasqueira.
-Minha bochecha direita também arde. Uma linha quente, de arame, cruzando o rosto. Algo morno escorre pelo queixo, desce pelo pescoço e entra pela gola da camisa. A bala além de ter acertado minha mão ricocheteou ao meu rosto.
+Minha bochecha direita também arde. Uma linha quente, de arame, cruzando o rosto. Algo morno escorre pelo queixo, desce pelo pescoço e entra pela gola da camisa. A bala atravessou a mão e ainda passou raspando no meu rosto.
 Agora dói.
 E dói muito.
 Os olhos lacrimejam sozinhos. Os dentes rangem. Meu corpo inteiro quer se dobrar em volta da mão, e eu continuo de pé, sendo um herói.
-Por que eu tentei parar um tiro com a mão?
+Por que tentei parar um tiro com a mão?
 Segundo disparo.
 Cada músculo pede para eu sair da frente.
 Atrás de mim há alguém. Fico.
@@ -36,7 +36,7 @@ Por um momento, tenho esperança. Por um pequeno momento, tudo isso vai ser só 
 Terceiro disparo.
 Um soco no peito, do lado esquerdo.
 Já era.
-Não precisa ser detetive para saber que parte eu perdi agora. Talvez eu não possa mais amar. Ou, o mais importante, viver. Não são os dois a mesma coisa?
+Não precisa ser detetive para saber que parte eu perdi agora. Talvez eu não possa mais amar. Ou, o mais importante, viver. Não seria os dois o mesmo?
 Ninguém me avisou que um tiro no peito é assim. Eu... Por algum motivo... Isso não dói.
 É frio.
 As batidas que martelavam meus ouvidos param. Minhas pernas ficam bambas. Meus braços não têm mais força para subir. Um gosto metálico toma a boca inteira, como se algum doente tivesse inventado um chiclete sabor moeda e eu fosse o otário mastigando.
@@ -54,7 +54,7 @@ Na coxa.
 A perna some debaixo de mim. O joelho bate no chão, e o chão sobe até o meu queixo.
 Levanto com a perna que sobrou.
 Agora eu vejo a cara dele. O suor escorrendo da testa. O cano da arma tremendo. Ele dá um passo para trás.
-Não entendi.
+Não entendo.
 Alguém está atirando e está com medo?
 É possível alguém tão patético?
 Não quer que eu chegue até você? Dá para ver na sua cara. Mas eu vou chegar. Mesmo que esse defunto ambulante não possa fazer nada contra você, esta noite você não leva ninguém além de mim. Só restam duas balas, e eu faço questão de que as duas sejam minhas.
@@ -62,8 +62,10 @@ Um, dois, três.
 Porque eu já sou um homem morto.
 Quinto disparo.
 Uma martelada na testa.
-Tudo branco. Não sinto mais nada. Não sei se estou de pé ou deitado. Não consigo mexer um músculo. A boca não tem mais gosto. A dor foi embora.
+Tudo branco. Não sinto mais nada. Nem sei se estou de pé ou deitado, muito menos consigo mexer um músculo. A boca não tem mais gosto. A dor foi embora.
 Então por que a preocupação não vai junto?
 Em algum lugar, longe, um microfone caído no chão apita.
 O sexto disparo. Ele aconteceu?
 Eu preciso impedir.
+
+![[00 — imagem 1.png]]

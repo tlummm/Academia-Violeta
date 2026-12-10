@@ -7,5 +7,3 @@ Reencarnei Inútil e Sem Poderes
 
 
 
-# Abreviação:
-
