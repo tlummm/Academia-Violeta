@@ -36,7 +36,7 @@ Por um momento, tenho esperança. Por um pequeno momento, tudo isso vai ser só 
 Terceiro disparo.
 Um soco no peito, do lado esquerdo.
 Já era.
-Não precisa ser detetive para saber que parte eu perdi agora. Talvez eu não possa mais amar. Ou, o mais importante, viver. Não seria os dois o mesmo?
+Não precisa ser detetive para saber que parte eu perdi agora. Talvez eu não possa mais amar. Ou, o mais importante, viver. Não seriam os dois o mesmo?
 Ninguém me avisou que um tiro no peito é assim. Eu... Por algum motivo... Isso não dói.
 É frio.
 As batidas que martelavam meus ouvidos param. Minhas pernas ficam bambas. Meus braços não têm mais força para subir. Um gosto metálico toma a boca inteira, como se algum doente tivesse inventado um chiclete sabor moeda e eu fosse o otário mastigando.
