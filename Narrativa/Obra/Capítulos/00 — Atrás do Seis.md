@@ -23,7 +23,7 @@ Cadê o resto?
 O mindinho está ali, preso por um fiapo de pele, pendurado. O vento balança ele, brincando nas costas da minha mão. Meu anelar, só Deus sabe onde foi parar.
 Tomar um tiro não é como nos filmes, com jatos vermelhos e membros espalhados para todo o lado. Na minha mão, pelo menos, está sendo em partes: primeiro vem a carne, rosada, aberta na maior parte dela. Depois o branco dos ossos, ossinhos de dedo, pequenos. Só então o sangue chega e encharca a mão, depois o braço e por fim o chão.
 Grãos pretos de pólvora estão cravados na pele, como pimenta-do-reino. Ardem feito faísca de churrasqueira.
-Minha bochecha direita também arde. Uma linha quente, de arame, cruzando o rosto. Algo morno escorre pelo queixo, desce pelo pescoço e entra pela gola da camisa. A bala atravessou a mão e ainda passou raspando no meu rosto.
+Minha bochecha direita também arde. Uma linha quente, de arame, cruzando o rosto. Algo morno escorre pelo queixo, desce pelo pescoço e entra pela gola da camisa. A bala, além de ter explodido minha mão, também passou raspando no rosto.
 Agora dói.
 E dói muito.
 Os olhos lacrimejam sozinhos. Os dentes rangem. Meu corpo inteiro quer se dobrar em volta da mão, e eu continuo de pé, sendo um herói.
@@ -50,22 +50,23 @@ Não tem mais volta. É ser uma lenda até o fim. Pôr um sorriso no rosto e ir 
 Cada respiração borbulha, como canudo no fundo do copo. Movo as pernas assim mesmo. Uma, depois a outra.
 Um, dois, três. Um, dois, três.
 Quarto disparo.
-Na coxa.
-A perna some debaixo de mim. O joelho bate no chão, e o chão sobe até o meu queixo.
+Na coxa. Acho que ele mirou para eu não ir mais atrás dele.
+Minha perna some debaixo de mim. O joelho bate no chão, e o chão sobe até o meu queixo.
 Levanto com a perna que sobrou.
-Agora eu vejo a cara dele. O suor escorrendo da testa. O cano da arma tremendo. Ele dá um passo para trás.
+Agora eu vejo a cara do atirador. Seu suor escorrendo da testa, o cano da arma tremendo e, como um covarde, ele dá um passo para trás.
 Não entendo.
-Alguém está atirando e está com medo?
+Segurando uma arma e está com medo?
 É possível alguém tão patético?
-Não quer que eu chegue até você? Dá para ver na sua cara. Mas eu vou chegar. Mesmo que esse defunto ambulante não possa fazer nada contra você, esta noite você não leva ninguém além de mim. Só restam duas balas, e eu faço questão de que as duas sejam minhas.
+Não quer que eu chegue até você? Dá para ver pela sua cara. Mas eu vou chegar. Mesmo que esse defunto ambulante não possa fazer nada contra você, esta noite você não leva ninguém além de mim. O tambor de um revólver tem seis balas. Restam duas. E eu faço questão de que sejam minhas.
 Um, dois, três.
-Porque eu já sou um homem morto.
+Porque agora eu já sou um homem morto.
+Um, dois, tr...
 Quinto disparo.
 Uma martelada na testa.
-Tudo branco. Não sinto mais nada. Nem sei se estou de pé ou deitado, muito menos consigo mexer um músculo. A boca não tem mais gosto. A dor foi embora.
+Vejo tudo branco. Não sinto mais nada. Nem sei se estou de pé ou deitado, muito menos consigo mexer um músculo. A boca não tem mais gosto. A dor foi embora.
 Então por que a preocupação não vai junto?
-Em algum lugar, longe, um microfone caído no chão apita.
-O sexto disparo. Ele aconteceu?
-Eu preciso impedir.
+Em algum lugar, longe daqui, há um microfone caído no chão. E ele apita, um guincho agudo de microfonia, insuportável. Aos poucos não consigo mais o ouvir. Não consigo mais ouvir nada.
+O sexto disparo. Ele aconteceu? Eu não sei.
+Mas eu preciso impedir.
 
 ![[00 — imagem 1.png]]
