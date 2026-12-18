@@ -62,7 +62,7 @@ Tiro o celular da mão dele, troco de vídeo para foto, estico o braço lá para
 Ele dá um joinha com a mão. Já sabia, ele só faz essa pose, desde moleque. Eu só abro um sorrisão e tiro a foto.
 Há um contraste entre a gente.
 O meu terno é escuro enquanto o dele é branco. Sim, esse maluco foi de terno branco para o casamento, e ainda de óculos escuros. Está se achando um caçador de vampiros. Diz ele que a cor da roupa realça a da pele. Papo de viado, embora entre a gente ele seja o que mais derruba mina.
-Na foto dá para ver os óculos dele, um pouco caídos pelo ângulo, mostrando metade dos olhos castanhos. Ele ficou legal. E eu também fiquei, mesmo que só tivesse dado um sorriso.
+Na foto dá para ver os óculos dele, um pouco caídos pelo ângulo, mostrando metade dos olhos castanhos. Ele ficou legal. E eu também fiquei, dando o maior sorriso que posso.
 ![[01 — imagem 1.png]]
 — Pronto. Tirado. Vamos lá — acelero.
 — Beleza.
@@ -112,7 +112,7 @@ Pele pálida, cabelo vermelho e olhos azuis. Uma rainha de conto de fadas no mei
 — Vai cuidar mesmo do Caçula, não é? — Gilmar pergunta com um sorriso.
 — Mas é claro que eu vou. Besta! Eu prometi no altar, e também quando aceitei isso aqui.
 Ela mostra a aliança no dedo. O diamante brilha com os olhos dela, da cor do mar.
-[IMAGEM]
+![[01 — imagem 2.png]]
 Barba se aproxima um pouco e fala:
 — Você e seu marido gostaram da decoração?
 — O quê? Nós amamos! As peônias brancas na entrada foram ideia sua, não foram? Ele me contou. A gente não sabe o que faria sem vocês…
