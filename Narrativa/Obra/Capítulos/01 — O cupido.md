@@ -10,12 +10,12 @@ Mas calma, não é fetiche de rico. As cabines ficam numa lateral, e as portas d
 As pias ficam na outra lateral, cada uma com seu espelhinho. Nada divino, mas funcional. Se dependesse do espelho de rei, quem fosse lavar o rosto ia sair daqui com torcicolo, de tanto virar o pescoço só para ver a cara limpa.
 Esse seria o meu caso. Graças a Deus os arquitetos eram inteligentes além de ricos.
 Lavo, lavo e lavo o rosto.
-Tento esconder meu nervosismo. Está mais para ansiedade, na verdade. Dou um sorriso para o meu reflexo, e ele sorri de volta para mim. Eu deveria esperar outra coisa?
+A água não leva nada. As mãos continuam frias, e a gola aperta mais cada vez que eu engulo. Dou um sorriso para o meu reflexo, e ele sorri de volta para mim. Eu deveria esperar outra coisa?
 Além disso, eu não deveria estar mal assim. Não tem motivo, porque a parte mais difícil já passou, afinal eu tinha sido… 
 — Padrinho!
 A porta abre, e uma voz vem junto.
 Me viro de leve.
-— Ah! Gilmar… — respondo aliviado, mas meio decepcionado.
+— Ah! Gilmar… — respondo.
 — O quê? Não está feliz em me ver?
 Começo a rir um pouco e respondo:
 — Vi essa cara feia o dia inteiro, como eu poderia estar feliz?
@@ -25,7 +25,7 @@ Com essa conversa ele chega ao meu lado. Ele dá um soquinho no meu ombro, mas s
 — Eu estava precisando de um ar — retruco, me virando de volta para o espelho, mas não para o de rei, e ajeitando a gola do meu traje.
 — Um ar? Num banheiro? Acha que sou retardado?
 Não consigo conter a risada.
-— Mas e aí, por que essa busca por mim?
+— Mas… Por que essa busca por mim?
 Gilmar estala a língua entre seus dentes e então fala:
 — A galera está querendo tirar uma foto. Todos juntos. Só falta um mané.
 — Só falta um? O Caçula vai tirar também?
@@ -35,10 +35,10 @@ Fica um silêncio.
 — Pô, cara, mas ele já… Na real, tu tem que superar isso aí — Gilmar insiste.
 Viro para ele e respondo:
 — Mas a gente só está fazendo isso por ele e o irmão dele, mano. A gente deve isso.
-Ele fica um pouco congelado.
+O sorriso dele trava.
 — Não, cara — Gilmar me responde — nem ele pensaria assim, parceiro. Ele ia querer ver a gente feliz, seguindo em frente, ricos e casados. Essas coisas aí de evangélico e pastor. Sei lá. Ser que nem o *brother* dele agora. Com alguém fiel e muito feliz.
-Não sei como responder.
-Só volto para a pia. Me apoio sobre ela com os dois braços e apenas olho para o ralo. O fundo do ralo é tão escuro. Mais do que o Gilmar, inclusive. E então começo a rir com meu pensamento.
+Volto para a pia.
+Me apoio sobre ela com os dois braços e apenas olho para o ralo. O fundo do ralo é tão escuro. Mais do que o Gilmar, inclusive. E então começo a rir com meu pensamento.
 — Acho que me passei — sussurro.
 Tomo mais um soco no ombro.
 Olho para ele.
@@ -54,14 +54,14 @@ Ele dá um pulinho, e com o braço direito apoiado no meu pescoço me faz abaixa
 Ele dá um sorriso.
 Eu também.
 Mas e aí?
-Passam alguns segundos. Fico sem entender nada. Então eu presto atenção no celular, vendo uma contagem de segundos subindo.
+Passam alguns segundos. Como assim? Então eu presto atenção no celular, vendo uma contagem de segundos subindo.
 — Você está gravando, seu mongol — reclamo.
 — Caramba!
 Tiro o celular da mão dele, troco de vídeo para foto e comento:
 — Faz a pose aí.
 Ele dá um joinha com a mão. Já sabia, ele só faz essa pose, desde moleque. Eu só abro um sorrisão e tiro a foto.
-Fica bem engraçado.
-Há um contraste entre a gente. O meu terno é escuro enquanto o dele é branco. Sim, esse maluco foi de terno branco para o casamento, e ainda de óculos escuros. Está se achando um caçador de vampiros. Diz ele que a cor da roupa realça a da pele. Papo de viado, embora entre a gente ele seja o que mais derruba mina.
+Há um contraste entre a gente.
+O meu terno é escuro enquanto o dele é branco. Sim, esse maluco foi de terno branco para o casamento, e ainda de óculos escuros. Está se achando um caçador de vampiros. Diz ele que a cor da roupa realça a da pele. Papo de viado, embora entre a gente ele seja o que mais derruba mina.
 Na foto dá para ver os óculos dele, um pouco caídos pelo ângulo, mostrando metade dos olhos castanhos. Ele ficou legal. E eu também fiquei, mesmo que só tivesse dado um sorriso.
 [IMAGEM]
 — Pronto. Tirado. Vamos lá — acelero.
@@ -76,7 +76,7 @@ Então abro ela.
 — Ué? — Gilmar pergunta, olhando para mim, ainda com o celular nas duas mãos. — Você é minha mulher por acaso?
 — Mano, você poderia pelo menos…
 — E aí!!! — ele me interrompe gritando para o meio da multidão lá fora.
-Fico bravo, mas antes de falar, acompanho com os olhos para quem ele está acenando, e lá vejo os desgraçados que eu chamo de amigos:
+Ia xingar ele, mas antes de falar, acompanho com os olhos para quem ele está acenando, e lá vejo os desgraçados que eu chamo de amigos:
 Barba e Açúcar.
 Estão no corredor, próximos do salão de festas, conversando entre si e às vezes acenando para alguns conhecidos que passam.
 Me aproximo deles com o Gilmar.
@@ -102,20 +102,20 @@ Ele recua. Afinal, Gilmar não mede a força, por mais que seja uma miniatura de
 Há um silêncio.
 Todo mundo ri.
 — Parece que vocês estão se divertindo muito! — uma voz feminina surge.
-É doce e muito suave.
+Doce e baixa, de um jeito que faz a gente baixar a voz também.
 Todos nós paramos de rir e nos viramos para ela.
-— Alice! — falo, meio sem jeito.
+— Alice! — falo, ajeitando a gola de novo.
 — A protagonista — Açúcar adiciona.
 — Muito obrigada — ela nos responde rindo, fazendo um gesto de princesa com o vestido.
-Sua risada é de acalmar almas.
-O clima de um monte de caipira muda quando a deusa chega entre os jecas. Pele pálida, cabelo vermelho e olhos azuis. Ela é linda. Como uma rainha de contos de fadas, se aproximando no meio de um monte de monstros de horror cósmico.
+O Barba engole um palavrão pela metade. O Gilmar tira os óculos escuros. Até o Açúcar passa a mão no cabelo molhado.
+Pele pálida, cabelo vermelho e olhos azuis. Uma rainha de conto de fadas no meio de um monte de bichos do mato. E a grande dama vem direto até eles.
 — Vai cuidar mesmo do Caçula, não é? — Gilmar pergunta com um sorriso.
 — Mas é claro que eu vou. Besta! Eu prometi no altar, e também quando aceitei isso aqui.
-Ela mostra a aliança no dedo. O diamante brilha junto com os olhos dela, da cor do mar.
+Ela mostra a aliança no dedo. O diamante brilha com os olhos dela, da cor do mar.
 [IMAGEM]
 Barba se aproxima um pouco e fala:
 — Você e seu marido gostaram da decoração?
-— O quê? Nós amamos! Ai! A gente não sabe o que faria sem vocês…
+— O quê? Nós amamos! As peônias brancas na entrada foram ideia sua, não foram? Ele me contou. A gente não sabe o que faria sem vocês…
 — Que isso! — Barba responde, um pouco avermelhado. — Só estamos ajudando o nosso Caçula.
 — Mas que ajuda, gente! — ela se vira para mim. — E você, Fred, sem você eu acho que a gente nem teria se conhe…
 — Sai dessas ideias aí — a interrompo. — Eu acredito no nosso Caçula. Eu sei que ele iria até você.
@@ -124,6 +124,10 @@ Barba se aproxima um pouco e fala:
 — Só se for na terceira idade — Açúcar, novamente, adiciona.
 — Não está ajudando, Açúcar — Gilmar aponta.
 Alice ri.
+— Então eu esperaria. Ele velho, corcunda e de bengala.
+Ela se curva um pouco e apoia a mão numa bengala invisível, simulando um idoso.
+Açúcar não tem resposta. Primeira vez no dia.
+Ela olha para mim um segundo a mais do que para os outros. O sorriso diminui, mas não some.
 Ela ia dizer algo, mas…
 — Sua prima da Europa só chegou agora, vem falar com ela — uma voz de velha surge da multidão.
 — Gente, eu preciso…
@@ -135,12 +139,12 @@ Me viro e ele continua:
 — Você merece? — dou uma zoada, voltando a olhar para a Alice correndo. Ela é bela até desesperada.
 Barba ri e comenta:
 — O próximo deveria ser eu, não?
-— Vocês são um bando de escrotos, vão arranjar a mina de vocês — me estresso ao responder.
+— Vocês são um bando de escrotos, vão arranjar a mina de vocês — respondo, mais alto do que devia.
 — Cara — Gilmar se intromete — a sua capacidade de arranjar para os outros é melhor do que a minha para mim mesmo. Faz a boa para nós. Você é tipo um anjo da guarda… Não, como era o nome… Copo alguma coisa… Um cupido!
 — Cupido — Açúcar fala com atenção em cada sílaba. — Esse nome é perfeito para você.
 Ele então se vira para Alice. Ela está conversando com várias moças, provavelmente primas, parecem todas gringas. Ele aponta para uma loira entre elas.
 — Acerta o coração daquela para mim, mano — ele continua.
-— O quê?! — eu fico incrédulo. — Você está achando que eu sou algum tipo de mágico?
+— O quê?! Você está achando que eu sou algum tipo de mágico?
 — Mágico não, Cupido.
 — Cara, mas eu disse…
 — Eu quero aquela gorda ali — Barba me interrompe, também apontando para uma moça. — Acerta ela para mim.
