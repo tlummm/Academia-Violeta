@@ -37,7 +37,7 @@ Terceiro disparo.
 Um soco no peito, do lado esquerdo.
 Já era.
 Não precisa ser detetive para saber que parte eu perdi agora. Talvez eu não possa mais amar. Ou, o mais importante, viver. Não seriam os dois o mesmo?
-Ninguém me avisou que um tiro no peito é assim. Eu... Por algum motivo... Isso não dói.
+Ninguém me avisou que um tiro no peito é assim. Eu… Por algum motivo… Isso não dói.
 É frio.
 As batidas que martelavam meus ouvidos param. Minhas pernas ficam bambas. Meus braços não têm mais força para subir. Um gosto metálico toma a boca inteira, como se algum doente tivesse inventado um chiclete sabor moeda e eu fosse o otário mastigando.
 E é frio.
@@ -60,7 +60,7 @@ Segurando uma arma e está com medo?
 Não quer que eu chegue até você? Dá para ver pela sua cara. Mas eu vou chegar. Mesmo que esse defunto ambulante não possa fazer nada contra você, esta noite você não leva ninguém além de mim. O tambor de um revólver tem seis balas. Restam duas. E eu faço questão de que sejam minhas.
 Um, dois, três.
 Porque agora eu já sou um homem morto.
-Um, dois, tr...
+Um, dois, tr…
 Quinto disparo.
 Uma martelada na testa.
 Vejo tudo branco. Não sinto mais nada. Nem sei se estou de pé ou deitado, muito menos consigo mexer um músculo. A boca não tem mais gosto. A dor foi embora.
