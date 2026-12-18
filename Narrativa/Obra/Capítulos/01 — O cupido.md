@@ -50,20 +50,20 @@ E então seguimos para a saída.
 — Cara! Quero tirar uma foto com o padrinho. Postar no insta.
 — Pode falar, tudo isso era só para tirar essa foto, né? Fala a verdade!
 — Que nada. Chega aí!
-Ele dá um pulinho, e com o braço direito apoiado no meu pescoço me faz abaixar um pouco. Ele estende o outro braço com o celular, desliza o dedo para o aplicativo de câmera.
-Ele dá um sorriso.
+Ele puxa a manga do meu terno até eu abaixar na altura dele e estica o braço com o celular, deslizando o dedo para o aplicativo de câmera.
+Então dá um sorriso.
 Eu também.
 Mas e aí?
 Passam alguns segundos. Como assim? Então eu presto atenção no celular, vendo uma contagem de segundos subindo.
 — Você está gravando, seu mongol — reclamo.
 — Caramba!
-Tiro o celular da mão dele, troco de vídeo para foto e comento:
+Tiro o celular da mão dele, troco de vídeo para foto, estico o braço lá para cima e passo o outro por cima do ombro dele. Comento:
 — Faz a pose aí.
 Ele dá um joinha com a mão. Já sabia, ele só faz essa pose, desde moleque. Eu só abro um sorrisão e tiro a foto.
 Há um contraste entre a gente.
 O meu terno é escuro enquanto o dele é branco. Sim, esse maluco foi de terno branco para o casamento, e ainda de óculos escuros. Está se achando um caçador de vampiros. Diz ele que a cor da roupa realça a da pele. Papo de viado, embora entre a gente ele seja o que mais derruba mina.
 Na foto dá para ver os óculos dele, um pouco caídos pelo ângulo, mostrando metade dos olhos castanhos. Ele ficou legal. E eu também fiquei, mesmo que só tivesse dado um sorriso.
-[IMAGEM]
+![[01 — imagem 1.png]]
 — Pronto. Tirado. Vamos lá — acelero.
 — Beleza.
 Ele vai em direção à porta enquanto mexe no celular com as duas mãos. Esse rato deve estar correndo para postar a foto logo. Quer receber uns *likes*. Algo me diz que isso tem a ver com pegar mina, mas não sei como elaborar, então vou nem continuar nessa ideia. Maníaco, apenas isso.
