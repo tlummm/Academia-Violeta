@@ -68,5 +68,4 @@ Então por que a preocupação não vai junto?
 Em algum lugar, longe daqui, há um microfone caído no chão. E ele apita, um guincho agudo de microfonia, insuportável. Aos poucos não consigo mais o ouvir. Não consigo mais ouvir nada.
 O sexto disparo. Ele aconteceu? Eu não sei.
 Mas eu preciso impedir.
-
 ![[00 — imagem 1.png]]
